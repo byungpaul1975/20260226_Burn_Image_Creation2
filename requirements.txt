@@ -1,0 +1,5 @@
+# Project dependencies
+# Add your dependencies here
+# numpy
+# pillow
+# opencv-python
